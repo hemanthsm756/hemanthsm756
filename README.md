@@ -50,14 +50,14 @@
 
 ---
 
-## 🚀 Featured Projects
 
-| Project | What it does | Tech | Links |
+## 🚀 Projects on My Roadmap
+
+| Project | What it will do | Planned tech | Status |
 |---|---|---|---|
-| **[Project 1 name]** | [Problem it solves] | [Tools] | [Repo](REPO_URL) · [Demo](DEMO_URL) |
-| **[Project 2 name]** | [Problem it solves] | [Tools] | [Repo](REPO_URL) · [Demo](DEMO_URL) |
-| **[Project 3 name]** | [Problem it solves] | [Tools] | [Repo](REPO_URL) · [Demo](DEMO_URL) |
-
+| 🤖 **RAG Chatbot** | Answers questions from uploaded PDFs | Python, LangChain, FastAPI, LLM API | 🗓️ Planned |
+| 📄 **AI Resume Analyzer** | Spots missing keywords and suggests resume improvements | Python, Streamlit, LLM API | 🗓️ Planned |
+| 🎯 **AI Interview Prep Bot** | Asks interview questions and gives feedback on answers | Python, Streamlit, Whisper, LLM API | 🗓️ Planned |
 ---
 
 ## 📜 Certifications
