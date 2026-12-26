@@ -51,13 +51,19 @@
 ---
 
 
-## 🚀 Projects on My Roadmap
+## 🚀 Featured Project
 
-| Project | What it will do | Planned tech | Status |
-|---|---|---|---|
-| 🤖 **RAG Chatbot** | Answers questions from uploaded PDFs | Python, LangChain, FastAPI, LLM API | 🗓️ Planned |
-| 📄 **AI Resume Analyzer** | Spots missing keywords and suggests resume improvements | Python, Streamlit, LLM API | 🗓️ Planned |
-| 🎯 **AI Interview Prep Bot** | Asks interview questions and gives feedback on answers | Python, Streamlit, Whisper, LLM API | 🗓️ Planned |
+### 📄 Resume Analyzer ✅ Live
+Compares a resume with a job description and shows the matching and missing keywords.
+
+`Python` `Streamlit` `pypdf`
+
+[Live Demo](https://resume-analyzer-jdyalenrfds7ofaiyajmby.streamlit.app) · [Code](https://github.com/hemanthsm756/resume-analyzer)
+
+## 🗓️ Up Next
+- AI suggestions for the Resume Analyzer
+- RAG chatbot for PDFs
+- AI interview prep bot
 ---
 
 ## 📜 Certifications
