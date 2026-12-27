@@ -60,16 +60,24 @@ Compares a resume with a job description and shows the matching and missing keyw
 
 [Live Demo](https://resume-analyzer-jdyalenrfds7ofaiyajmby.streamlit.app) · [Code](https://github.com/hemanthsm756/resume-analyzer)
 
+### 🤖 Chat with your PDF
+
+A RAG chatbot that answers questions from a PDF and shows page numbers.
+
+`Python` `Streamlit` `Gemini API` `FAISS`
+
+[Code](https://github.com/hemanthsm756/pdf-chatbot)
+
 ## 🗓️ Up Next
 - AI suggestions for the Resume Analyzer
-- RAG chatbot for PDFs
 - AI interview prep bot
 ---
 
 ## 📜 Certifications
 
 - Tata: GenAI Powered Data Analytics Job Simulation
-- Getting Started with Artificial Intelligence
+- IBM : Getting Started with Artificial Intelligence
+- Claude Code 101 (Claude Academy)
 
 ---
 
