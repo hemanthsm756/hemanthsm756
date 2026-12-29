@@ -77,7 +77,10 @@ A RAG chatbot that answers questions from a PDF and shows page numbers.
 
 - Tata: GenAI Powered Data Analytics Job Simulation
 - IBM : Getting Started with Artificial Intelligence
-- Claude Code 101 (Claude Academy)
+- Claude Academy : Claude Code 101
+- Microsoft : EY-Microsoft AI Skills Passport
+
+
 
 ---
 
