@@ -51,7 +51,7 @@
 ---
 
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### 📄 Resume Analyzer ✅ Live
 Compares a resume with a job description and shows the matching and missing keywords.
@@ -67,6 +67,14 @@ A RAG chatbot that answers questions from a PDF and shows page numbers.
 `Python` `Streamlit` `Gemini API` `FAISS`
 
 [Code](https://github.com/hemanthsm756/pdf-chatbot)
+
+### 🔍 AI Code Reviewer
+
+Reviews code for bugs, security, performance and structure using a local model, with no API key.
+
+`Python` `Streamlit` `Ollama` `Mistral`
+
+[Code](https://github.com/hemanthsm756/ai-code-reviewer)
 
 ## 🗓️ Up Next
 - AI suggestions for the Resume Analyzer
